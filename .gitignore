@@ -1,0 +1,40 @@
+# ==========================================
+# Projeto
+# ==========================================
+
+.env
+.env.*
+!.env.example
+
+.DS_Store
+Thumbs.db
+
+.idea/
+.vscode/
+
+*.log
+
+*.tmp
+*.temp
+
+# ==========================================
+# Frontend / Node
+# ==========================================
+
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/dist/
+frontend/build/
+frontend/.vercel/
+
+# ==========================================
+# Backend
+# ==========================================
+
+backend/target/
+backend/build/
+backend/bin/
+backend/.gradle/
+
+*.class
